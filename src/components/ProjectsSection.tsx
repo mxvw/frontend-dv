@@ -22,6 +22,13 @@ const projects = [
     github: "https://github.com",
     live: "https://togenhere.vercel.app/",
   },
+  {
+    title: "Online Shop",
+    description: "Sayt orqali istalgan narsangizni online ravishda sotishingiz mumkin",
+    tags: ["TypeScript", "React", "OpenAI",],
+    github: "https://github.com",
+    live: "https://online-shop-six-ebon.vercel.app/",
+  },
 
 ];
 
