@@ -29,6 +29,20 @@ const projects = [
     github: "https://github.com",
     live: "https://online-shop-six-ebon.vercel.app/",
   },
+  {
+    title: "TechNova",
+    description: "We Build Modern Digital Solutions Full- stack development, cloud architecture, and AI integration — we turn complex challenges into elegant, scalable software.",
+    tags: ["TypeScript", "React"],
+    github: "https://github.com",
+    live: "https://tech-nova-web-amber.vercel.app/",
+  },
+  {
+    title: "ApexCorp",
+    description: "Elevate Your Business Beyond Limits We deliver innovative solutions that drive growth, streamline operations, and transform the way you do business.",
+    tags: ["TypeScript", "React",],
+    github: "https://github.com",
+    live: "https://business-pi-ruby.vercel.app/",
+  },
 
 ];
 
