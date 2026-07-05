@@ -19,7 +19,7 @@ const HeroSection = () => {
           <div className="w-40 h-40 mx-auto rounded-full overflow-hidden border-2 border-primary/40 animate-glow-pulse">
             <img
               src={developerPhoto}
-              alt="Senior Dasturchi"
+              alt="Dasturchi"
               width={512}
               height={512}
               className="w-full h-full object-cover"
@@ -30,13 +30,13 @@ const HeroSection = () => {
         {/* Name & Title */}
         <div className="animate-fade-in-up" style={{ animationDelay: "0.15s", opacity: 0 }}>
           <p className="font-mono text-primary text-sm tracking-widest uppercase mb-3">
-            {"// Senior Full-Stack Developer"}
+            {"// Frontend Developer"}
           </p>
           <h1 className="font-heading text-5xl md:text-7xl font-bold mb-4 bg-clip-text text-transparent" style={{ backgroundImage: "var(--gradient-primary)" }}>
             Diyorbek Foziljonov
           </h1>
           <p className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed">
-            2+ yillik tajriba bilan murakkab web saytlar yarataman.
+            1 yillik tajriba bilan murakkab web saytlar yarataman.
             React, Node.js, va zamonaviy texnologiyalar bo'yicha ekspert.
           </p>
         </div>

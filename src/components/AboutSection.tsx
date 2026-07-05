@@ -1,13 +1,12 @@
 const stats = [
-  { value: "2+", label: "Yillik tajriba" },
+  { value: "1+", label: "Yillik tajriba" },
   { value: "10+", label: "Tugallangan loyihalar" },
   { value: "20+", label: "Mamnun mijozlar" },
   { value: "4+", label: "Ochiq kodli loyihalar" },
 ];
 
 const skills = [
-  "HTML", "CSS", "React", "Next.js", "TypeScript", "Node.js", "Python",
-  "PostgreSQL", "MongoDB", "React Native", "Tailwind CSS", "Redis", "Git",
+  "HTML", "CSS", "JavaScript", "React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS", "Git",
 ];
 
 const AboutSection = () => {
@@ -26,7 +25,7 @@ const AboutSection = () => {
               Zamonaviy texnologiyalar va arxitekturalardan foydalangan holda yuqori sifatli mahsulotlar yaratdim. Backend va frontend yo‘nalishlarida ishlash tajribam mavjud bo‘lib, tizimlarning barqarorligi va kengaytirilishini ta’minlashga alohida e’tibor qarataman.
             </p>
             <p>
-              Asosan React va Node.js ekotizimida ishlayman. Sizning kompaniyangizda ishlash orqali o‘z tajribamni yanada boyitish va jamoangizga foyda keltirishga ishonaman.
+              Asosan React va TypeScript ekotizimida ishlayman. Sizning kompaniyangizda ishlash orqali o‘z tajribamni yanada boyitish va jamoangizga foyda keltirishga ishonaman.
             </p>
           </div>
 
